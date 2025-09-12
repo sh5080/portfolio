@@ -10,7 +10,7 @@ const ProjectOverview: React.FC = () => {
       <Project>
         <ProjectLink to="postaurant" smooth={true} duration={500}>
           <h2>사이드 프로젝트: AI 블로그 포스트 생성기 API</h2>
-          <h3>2025.07 ~ 현재</h3>
+          <h3>2025.07 ~ 2025.08</h3>
         </ProjectLink>
         <ul>
           <li>NestJS와 Fastify 기반 AI 블로그 포스트 생성 API 개발</li>
@@ -24,7 +24,7 @@ const ProjectOverview: React.FC = () => {
       <Project>
         <ProjectLink to="ndns" smooth={true} duration={500}>
           <h2>사이드 프로젝트: 내돈내산</h2>
-          <h3>2025.04 ~ 현재</h3>
+          <h3>mvp:2025.04 ~ 2025.08, 추가 기능 개발: 2025.08 ~ 현재</h3>
         </ProjectLink>
         <ul>
           <li>협찬 필터링 기능 구현</li>
@@ -51,7 +51,7 @@ const ProjectOverview: React.FC = () => {
             사내 프로젝트: LG 멤버십 앱 운영, 유지보수 / 백오피스 및 관련 모듈
             개발
           </h2>
-          <h3>2024.08 ~ 현재</h3>
+          <h3>2024.08 ~ 2025.09</h3>
         </ProjectLink>
         <ul>
           <li>LG 멤버십 앱 운영, api 개발 및 유지보수</li>

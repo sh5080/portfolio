@@ -37,7 +37,7 @@ const Postaurant: React.FC = () => {
           주변에서 필요로 하는 기능을 구현하다가 조금 더 확장성 있는 서비스를 만들기 위해 블로그 포스트 생성기 API 서비스를 만들게 되었습니다. 
           처음에는 api형식이여서 서버리스로 개발을 시작했고, 서버리스 환경을 자체적인 api로 구현해본 것은 처음인데, 약간의 콜드스타트가 있지만 가성비가 매우 뛰어나고 오히려 트래픽이 많아져도 일시적인 애플리케이션 레벨에서의 해결보다 vm으로 자연스럽게 마이그레이션하면서 확장할 계획 중에 있습니다.
 
-          테스트 계정: testuser1@test.com / test123123!
+
         </Paragraph>
         <Paragraph>
           JWT 기반 인증 시스템과 AWS S3 연동을 통해 안전한 파일 업로드를 구현했으며, 
@@ -89,7 +89,7 @@ const Postaurant: React.FC = () => {
         <SubSection>
           <SubTitle>데이터베이스 설계</SubTitle>
           <DetailItem>
-            - PostgreSQL 데이터베이스와 Drizzle ORM을 활용한 타입 안전한 데이터 관리
+            - PostgreSQL 데이터베이스와 Drizzle ORM을 활용한 type-safe한 데이터 관리
             <br />
             - 사용자, 포스트, 템플릿, 즐겨찾기 등 스키마 설계
             <br />
@@ -104,9 +104,7 @@ const Postaurant: React.FC = () => {
             <br />
             - Google Artifact Registry를 활용한 컨테이너 이미지 관리
             <br />
-            - Pino를 활용한 구조화된 로깅 시스템
-            <br />
-            - 환경별 로깅 설정 (개발: Pretty print, 프로덕션: JSON)
+            - Pino를 활용한 환경별 로깅 설정 (개발: Pretty print, 프로덕션: JSON)
           </DetailItem>
         </SubSection>
 
