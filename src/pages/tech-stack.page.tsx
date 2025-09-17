@@ -24,7 +24,8 @@ const TechStack: React.FC = () => {
         <br />
         5점 만점에 4점 이상은 겪은 트러블슈팅이 많아 자신이 있고, 3점은 겪은
         경험이 다소 부족할 수 있으나 회사 업무로 사용할 자신이 있습니다. 그
-        아래는 구현 경험은 있으나 부족하여 필요한 상황이 온다면 열심히 공부해보겠습니다.
+        아래는 구현 경험은 있으나 부족하여 필요한 상황이 온다면 열심히
+        공부해보겠습니다.
       </DetailItem>
 
       <Category>
@@ -68,6 +69,13 @@ const TechStack: React.FC = () => {
           <li>
             Nest - Bull / RabbitMQ <Rating level={2} />
           </li>
+          <br />
+          <li>API</li>
+          <li>
+            RESTful API <Rating level={5} />
+            GraphQL <Rating level={3} />
+          </li>
+          <br />
         </ul>
       </Category>
 
