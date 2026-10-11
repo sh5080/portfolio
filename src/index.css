@@ -5,15 +5,19 @@
     "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  --color-paper: #ffffff;
-  --color-wash: #f4f5fb;
-  --color-ink: #14110f;
-  --color-mute: #55545c;
-  --color-faint: #8c8b94;
-  --color-rule: #e4e4ea;
-  --color-blue: #1d2bd8;
-  --color-blue-wash: #eef0ff;
-  --color-band: #1d2bd8;
+  --color-paper: light-dark(#ffffff, #0d0e18);
+  --color-wash: light-dark(#f4f5fb, #151726);
+  --color-ink: light-dark(#14110f, #ececf3);
+  --color-mute: light-dark(#55545c, #a6a7b8);
+  --color-faint: light-dark(#8c8b94, #6c6e85);
+  --color-rule: light-dark(#e4e4ea, #262840);
+  --color-blue: light-dark(#1d2bd8, #8f9bff);
+  --color-blue-wash: light-dark(#eef0ff, #1a1f4a);
+  --color-band: light-dark(#1d2bd8, #161a3f);
+}
+
+:root {
+  color-scheme: light dark;
 }
 
 * {
