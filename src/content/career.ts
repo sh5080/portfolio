@@ -33,7 +33,21 @@ export const previousRoles: Role[] = [
 ];
 
 export const sideProjects: SideProject[] = [
-
+  {
+    name: "home-hub",
+    href: "https://github.com/sh5080/home-hub",
+    period: "2026.07 — 현재",
+    summary:
+      "집 안의 Zigbee·BLE·RF·Wi-Fi 기기를 Go 단일 바이너리 허브 하나로 묶어, 별도 앱 없이 애플 홈에서 전부 제어하는 홈 IoT 허브입니다. 라즈베리 파이에서 상시 운영하고 있습니다.",
+    points: [
+      "프로토콜과 무관한 기기 모델과 이벤트 버스를 가운데 두고, Zigbee·MQTT·HomeKit(HAP)·Matter·RF·클라우드 API를 어댑터로 붙였습니다. 새 종류의 기기가 생겨도 어댑터 하나만 늘어납니다.",
+      "램 1GB인 라즈베리 파이에서 Docker나 외부 브로커 없이 MQTT 브로커까지 한 프로세스에 담았습니다.",
+      "라이브러리가 없으면 프로토콜을 직접 구현합니다. 산 Zigbee 동글이 기존 라이브러리가 지원하지 않는 칩이라 EZSP를 바닥부터 구현해 실제 동글로 네트워크 생성·복구까지 검증했고, Go에 쓸 만한 구현이 없는 Matter 컨트롤러와 Tuya LAN 3.5도 스펙의 테스트 벡터를 기준으로 한 층씩 쌓고 있습니다.",
+      "앱이 없는 RF 전용 실링팬은 사내 박사님께 SDR로 리모컨 신호를 해독하는 법을 배워, 447MHz에서 도는 것을 확인하고 붙였습니다. 로직을 둘 곳도 나눴습니다. 신호는 하드웨어로 검증된 ESP32 펌웨어가 그대로 맡고, 허브는 HomeKit 명령을 MQTT 토픽으로 바꾸는 일만 합니다. BLE로만 제어되는 실링팬도 ESP32가 받아 MQTT로 넘깁니다.",
+      "Wi-Fi 기기인 거실 전동커튼은 제조사 오픈 API로 제어하고 MQTT 푸시로 상태까지 받아 애플 홈에 붙였습니다.",
+    ],
+    stack: ["Go", "HomeKit (HAP)", "Zigbee (EZSP)", "MQTT", "Matter", "BLE", "ESP32 · ESPHome", "Raspberry Pi"],
+  },
   {
     name: "내돈내산",
     href: "https://github.com/ndns-dev",
