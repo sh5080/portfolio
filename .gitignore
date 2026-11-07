@@ -46,4 +46,6 @@ Temporary Items
 # End of https://www.toptal.com/developers/gitignore/api/macos/node_modules
 
 
+# deploy target (host, key) — never commit
+/deploy.local.env
 *.tsbuildinfo
