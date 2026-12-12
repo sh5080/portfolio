@@ -85,6 +85,6 @@ export const skills: SkillGroup[] = [
   { group: "Event · Messaging", items: ["Event Store · Saga", "AWS SQS", "RabbitMQ", "Bull"] },
   { group: "Testing", items: ["Vitest", "node:test", "MSW", "Testing Library", "Playwright", "Storybook"] },
   { group: "Infra", items: ["AWS (Lambda, EC2, S3, SQS, EventBridge)", "GCP Cloud Run", "Docker", "GitHub Actions", "Jenkins"] },
-  { group: "Observability", items: ["CloudWatch", "Prometheus"] },
+  { group: "Observability", items: ["ClickStack (ClickHouse · HyperDX)", "CloudWatch", "Prometheus"] },
   { group: "Frontend", items: ["React", "Next.js", "Apollo Client"] },
 ];

@@ -31,6 +31,7 @@ export const vendit: {
     "React",
     "Vitest · MSW",
     "Storybook",
+    "ClickStack",
   ],
   cases: [
     {
@@ -169,6 +170,28 @@ export const vendit: {
         "버그를 '이 조건에서 이렇게 보인다'는 스토리 하나로 재현하고 공유할 수 있게 됐습니다.",
       ],
       keywords: ["Storybook", "State Matrix", "Failure Injection", "Mock Apollo", "Deterministic Fixture"],
+    },
+    {
+      id: "observability",
+      tag: "Observability",
+      title: "팀 공유 텔레메트리 환경 구축 — 같은 화면을 보며 오류를 추적",
+      summary:
+        "로그는 CloudWatch에 14일만 남고, 서비스마다 모양이 달라 오류 하나를 따라가려면 사람마다 다른 방법으로 뒤져야 했습니다. 로그의 모양부터 맞추고, 그 로그를 팀이 함께 보는 ClickStack 환경으로 모아, 오류를 같은 화면에서 추적하게 했습니다.",
+      flow: ["오퍼레이션별 구조화 로그", "ClickStack으로 동기화", "팀이 같은 환경을 공유", "오류 추적·알림"],
+      problem: [
+        "서비스마다 로그 모양이 달라, 어떤 오퍼레이션이 어느 업장에서 느리거나 실패하는지 한눈에 보기 어려웠습니다.",
+        "CloudWatch는 보관 기간이 짧고 검색이 번거로워, 지난 장애를 되짚기 힘들었고 누가 찾느냐에 따라 보는 것이 달랐습니다.",
+      ],
+      approach: [
+        "모든 GraphQL 서비스가 오퍼레이션마다 구조화된 JSON 한 줄을 남기는 공용 Apollo 플러그인을 만들어, 로그의 모양을 먼저 맞췄습니다.",
+        "CloudWatch의 서버·Lambda 로그를 ClickStack(ClickHouse + HyperDX)으로 옮기는 도구를 만들었습니다. 별도 계측 없이 GraphQL 로그를 트레이스 형태로 바꿔 넣고, 원본과 건수를 대조해 누락을 확인합니다.",
+        "한 사람의 ClickStack을 팀이 함께 보도록 공유 모드를 두어, 각자 로그를 받지 않아도 같은 데이터와 같은 대시보드를 봅니다. 대시보드(API 상태, 큐·드레인, Lambda 등)와 SQS 실패 큐·적체 알림도 같은 환경에 붙였습니다.",
+      ],
+      result: [
+        "오류가 나면 팀이 같은 화면에서 요청 하나를 업장·오퍼레이션 단위로 따라가며 원인을 좁힙니다.",
+        "로그를 90일 동안 보관해, 지난 장애도 같은 방법으로 되짚을 수 있습니다.",
+      ],
+      keywords: ["ClickStack", "ClickHouse", "HyperDX", "Structured Logging", "CloudWatch EMF"],
     },
   ],
 };
