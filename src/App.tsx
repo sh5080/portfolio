@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { profile } from './content/profile'
 import { vendit } from './content/vendit'
 import { education, previousRoles, sideProjects, skills } from './content/career'
@@ -41,9 +42,9 @@ function Header() {
 function Hero() {
   return (
     <section id="top" className="wrap pt-16 pb-4 lg:pt-24 lg:pb-6">
-      <div className="max-w-[760px]">
+      <div className="max-w-[900px]">
         <p className="m-0 text-[15px] font-semibold text-blue">
-          {profile.name} · {profile.role}
+          {profile.role}
         </p>
         <h1 className="mt-5 mb-0 text-[clamp(32px,5vw,52px)] font-bold leading-[1.22] tracking-[-0.04em]">
           {profile.headline.map((l) => (
@@ -52,10 +53,15 @@ function Hero() {
             </span>
           ))}
         </h1>
-        <div className="mt-8 grid max-w-[640px] gap-3 text-[17.5px] text-mute">
+        <div className="mt-8 grid max-w-[760px] gap-3 text-[17.5px] text-mute text-pretty">
           {profile.intro.map((p) => (
             <p key={p} className="m-0">
-              {p}
+              {p.split('\n').map((line, i) => (
+                <Fragment key={line}>
+                  {i > 0 && <br className="max-md:hidden" />}
+                  {line}{' '}
+                </Fragment>
+              ))}
             </p>
           ))}
         </div>
